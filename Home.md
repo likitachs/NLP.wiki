@@ -11,7 +11,7 @@ Below is the example
 ### Different different visualization- Bar Graph
 ![](https://github.com/likitachs/NLP/blob/main/ICE/Bar_Graph.jpeg)
 
-
+## Code
 
 `import urllib.request`
 `from bs4 import BeautifulSoup`
