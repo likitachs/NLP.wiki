@@ -64,4 +64,4 @@ Yes, we can provide different visualizations for frequency distribution.
 `plt.show()`
 
 
-
+![](https://github.com/likitachs/NLP/blob/main/ICE/After_Removing_Stopwords.png)
