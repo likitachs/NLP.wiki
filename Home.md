@@ -65,3 +65,7 @@ Yes, we can provide different visualizations for frequency distribution.
 
 
 ![](https://github.com/likitachs/NLP/blob/main/ICE/After_Removing_Stopwords.png)
+
+![](https://github.com/likitachs/NLP/blob/main/ICE/Bar_Graph.jpeg)
+
+
