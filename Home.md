@@ -1,12 +1,16 @@
-1.	Why we use stopwords? Why stopwords are not necessary for NLP frequency distribution.
-Stop words are used to connect the words like at, is and that. They are the most common words used in the natural language, appear most commonly in the text document which are filtered out before or after the natural language data is processed. 
-Stop words are not necessary for NLP frequency distribution as they highly appear in text document which are not required for the text analysis or sentence analysis. 
-2.	Based on high frequency words what information you can extract from the graph?
-Frequency defines how common a word has appeared in the information depending on the total number of words. Depending on the frequency of the words, it helps to know on what the information is talking about. 
+1. **Why we use stopwords? Why stopwords are not necessary for NLP frequency distribution.**
+Stop words are used to connect the words like at, is, and that. They are the most common words used in the natural language, appear most commonly in the text document which is filtered out before or after the natural language data is processed. 
+Stop words are not necessary for NLP frequency distribution as they highly appear in a text document which is not required for text analysis or sentence analysis. 
+2. **Based on high-frequency words what information you can extract from the graph?**
+Frequency defines how common a word has appeared in the information depending on the total number of words. Depending on the frequency of the words, it helps to know what the information is talking about. 
 Depending on the frequency extracted from the graph, the main context can be interpreted. 
 
-3.	Can you provide different visualization for frequency distribution? If yes, please perform. If no, why?
+3. **Can you provide different visualization for frequency distribution? If yes, please perform. If no, why?**
 Yes, we can provide different visualizations for frequency distribution. 
+Below is the example
+Different different visualization- Bar Graph
+![](https://github.com/likitachs/NLP/blob/main/ICE/Bar_Graph.jpeg)
+
 
 
 `import urllib.request`
@@ -69,5 +73,3 @@ Graph after removing the stopwords
 Graph before removing the stopwords
 ![](https://github.com/likitachs/NLP/blob/main/ICE/Without_Removing_StopWords.png)
 
-Different different visualization- Bar Graph
-![](https://github.com/likitachs/NLP/blob/main/ICE/Bar_Graph.jpeg)
