@@ -1,3 +1,5 @@
+# NLP ICE- 1
+
 1. **Why we use stopwords? Why stopwords are not necessary for NLP frequency distribution.**
 Stop words are used to connect the words like at, is, and that. They are the most common words used in the natural language, appear most commonly in the text document which is filtered out before or after the natural language data is processed. 
 Stop words are not necessary for NLP frequency distribution as they highly appear in a text document which is not required for text analysis or sentence analysis. 
