@@ -8,7 +8,7 @@ Depending on the frequency extracted from the graph, the main context can be int
 3. **Can you provide different visualization for frequency distribution? If yes, please perform. If no, why?**
 Yes, we can provide different visualizations for frequency distribution. 
 Below is the example
-Different different visualization- Bar Graph
+### Different different visualization- Bar Graph
 ![](https://github.com/likitachs/NLP/blob/main/ICE/Bar_Graph.jpeg)
 
 
@@ -67,9 +67,9 @@ Different different visualization- Bar Graph
 `plt.bar(keys[0:10], values[0:10], color='blue')`
 `plt.show()`
 
-Graph after removing the stopwords
+## Graph after removing the stopwords
 ![](https://github.com/likitachs/NLP/blob/main/ICE/After_Removing_Stopwords.png)
 
-Graph before removing the stopwords
+## Graph before removing the stopwords
 ![](https://github.com/likitachs/NLP/blob/main/ICE/Without_Removing_StopWords.png)
 
