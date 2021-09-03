@@ -63,9 +63,11 @@ Yes, we can provide different visualizations for frequency distribution.
 `plt.bar(keys[0:10], values[0:10], color='blue')`
 `plt.show()`
 
-
+Graph after removing the stopwords
 ![](https://github.com/likitachs/NLP/blob/main/ICE/After_Removing_Stopwords.png)
 
+Graph before removing the stopwords
+![](https://github.com/likitachs/NLP/blob/main/ICE/Without_Removing_StopWords.png)
+
+Different different visualization- Bar Graph
 ![](https://github.com/likitachs/NLP/blob/main/ICE/Bar_Graph.jpeg)
-
-
